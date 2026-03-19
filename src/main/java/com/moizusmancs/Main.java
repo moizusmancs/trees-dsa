@@ -1,26 +1,25 @@
 package com.moizusmancs;
 
 import com.moizusmancs.binaryTrees.BinaryTree;
+import com.moizusmancs.binaryTrees.MBT;
 
 public class Main {
     static void main() {
-        BinaryTree tree = new BinaryTree();
+        MBT tree = new MBT();
 
-        tree.populate();
+        tree.populateBinaryTree();
 
-        System.out.println("\nTree Structure:");
-        tree.display();
 
         System.out.print("\nInorder: ");
-        tree.inorder();
+        tree.printInorder();
 
         System.out.print("Preorder: ");
-        tree.preorder();
+        tree.printPreorder();
 
         System.out.print("Postorder: ");
-        tree.postorder();
+        tree.printPostorder();
 
         System.out.print("BFS: ");
-        tree.bfs();
+        tree.printBfs();
     }
 }
